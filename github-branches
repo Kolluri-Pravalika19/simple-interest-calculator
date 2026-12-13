@@ -1,0 +1,10 @@
+```text
+PS C:\Users\palab\mcino-Introduction-to-Git-and-GitHub> git branch -avv
+  bug-fix-typo        32fd342 Fix typo in README
+* main                32fd342 [origin/main: ahead 1] Fix typo in README
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main 850b0ac Add forked repository verification
+PS C:\Users\palab\mcino-Introduction-to-Git-and-GitHub> git status -sb
+## main...origin/main [ahead 1]
+PS C:\Users\palab\mcino-Introduction-to-Git-and-GitHub>
+```
